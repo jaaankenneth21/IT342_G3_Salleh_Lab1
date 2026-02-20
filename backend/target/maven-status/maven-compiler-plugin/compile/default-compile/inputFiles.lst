@@ -1,0 +1,14 @@
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\repository\UserRepository.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\entity\User.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\dto\LoginRequest.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\security\JwtUtil.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\dto\AuthResponse.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\service\UserService.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\security\JwtAuthFilter.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\config\SecurityConfig.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\dto\UpdateProfileRequest.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\dto\RegisterRequest.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\controller\UserController.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\controller\AuthController.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\EcoQuestApplication.java
+C:\Users\Acer\.vscode\ecoquest\backend\src\main\java\com\ecoquest\dto\UserResponse.java
